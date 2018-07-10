@@ -43,6 +43,13 @@
 
 `$ samtools index [sorted_bamfile]`
 
+`samtools flagstat`
+
+`samtools idxstats`
+
+`samtools stats`
+
+
 * Visualize your BAM file in text mode
 
 `$ samtools tview [sorted_bam] [reference]`
@@ -54,3 +61,4 @@
 > If you’re using Windows/PuTTY, use WinSCP to download file from the server
 
 * Open downloaded BAM file with IGV
+
